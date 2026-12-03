@@ -1,13 +1,16 @@
-# python
-https://cwh-full-next-space.fra1.cdn.digitaloceanspaces.com/YouTube/The%20Ultimate%20Python%20Handbook.pdf
+# Python Practice
 
+A collection of Python learning exercises and experiments.
 
-#to know type
-print(type(variable_name))
+## Contents
 
+- `python_cwh/`: practice exercises and examples following Python learning material.
+- `pythonu/`: additional Python exercises and package experiments.
 
-print("hello",end="")
-print("world",end="")
-#end="" help in printing in the same line 
+## Run a script
 
-ctrl+/ to comment and uncomment
+```bash
+python path/to/script.py
+```
+
+Run individual scripts from the repository root. Some exercises read input from the terminal or use local text files.
